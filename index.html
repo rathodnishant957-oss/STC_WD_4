@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>Lists</h2>
+        <input type="text" id="newListName" placeholder="New list name">
+        <button id="addListBtn">Add List</button>
+        <div id="listsContainer"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+        <h2 id="currentListTitle">Select a List</h2>
+
+        <div class="task-inputs" id="taskSection" style="display:none;">
+            <input type="text" id="taskText" placeholder="Task description">
+            <input type="date" id="taskDate">
+            <input type="time" id="taskTime">
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+
+        <div id="tasksContainer"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
